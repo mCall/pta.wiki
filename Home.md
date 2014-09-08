@@ -4,3 +4,4 @@ Do you have a home inventory?  Is it easy to keep up to date with your latest pu
 
 Check out the app settings to see how you can tailor to your liking.
 
+Contact developer at purchaseTrackerAssistant@yahoo.com
