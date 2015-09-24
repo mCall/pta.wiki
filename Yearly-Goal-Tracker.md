@@ -1,0 +1,1 @@
+This is the support page for the Yearly Goal Tracker applicationn
